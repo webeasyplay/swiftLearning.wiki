@@ -1,1 +1,1 @@
-Welcome to the swiftLearning wiki!
+歡迎進入本課程，有任何問題歡迎與我聯繫
