@@ -4,9 +4,10 @@ XCode Zoomin/out
 
 Xcode 8可以按住alt使用滾輪，選單則因版本不同，略有差異
 
-![](http://i.imgur.com/nbvdduj.png) 
+![](http://i.imgur.com/nbvdduj.png)
 
 以下轉貼自https://disp.cc/b/11-7Mtc
+
 ⌘ = Command
 ⇧ = Shift
 ⌥ = Option/Alt
