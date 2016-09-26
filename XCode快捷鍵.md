@@ -1,4 +1,4 @@
-XCode Zoomin/out
+Xcode Zoom in/out
 
 直接在Storyboard 上面ctrl+左鍵即可呼出選單
 
