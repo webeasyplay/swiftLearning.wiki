@@ -1,3 +1,12 @@
+XCode Zoomin/out
+
+直接在Storyboard 上面ctrl+左鍵即可呼出選單
+
+Xcode 8可以按住alt使用滾輪，選單則因版本不同，略有差異
+
+![](http://i.imgur.com/nbvdduj.png) 
+
+以下轉貼自https://disp.cc/b/11-7Mtc
 ⌘ = Command
 ⇧ = Shift
 ⌥ = Option/Alt
@@ -73,5 +82,3 @@ ctrl+;  End   Move to End of Line
 command+d    複製目前這一行
 shift+delete 刪除目前這行
 shift+enter  在目前這行下面新增一行 
-
-以上轉貼自https://disp.cc/b/11-7Mtc
